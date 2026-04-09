@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error-container": "#ff97a3",
+              "secondary-dim": "#b5bc9d",
+              "background": "#0e0c1b",
+              "surface-container": "#19172c",
+              "secondary-fixed": "#eaf2d0",
+              "error-dim": "#c8475d",
+              "inverse-on-surface": "#565365",
+              "surface-container-low": "#131123",
+              "on-surface": "#e8e2ff",
+              "outline-variant": "#484463",
+              "secondary-container": "#222812",
+              "on-background": "#e8e2ff",
+              "on-secondary-fixed": "#424930",
+              "primary-fixed": "#b6bcff",
+              "primary-container": "#818cf8",
+              "tertiary": "#f5ffc5",
+              "surface-dim": "#0e0c1b",
+              "inverse-surface": "#fcf8ff",
+              "tertiary-dim": "#d6ed7d",
+              "surface-container-lowest": "#000000",
+              "on-tertiary": "#556600",
+              "tertiary-fixed": "#e4fb89",
+              "secondary-fixed-dim": "#dce3c2",
+              "secondary": "#c3caaa",
+              "primary": "#919bff",
+              "surface-container-high": "#1f1c35",
+              "error": "#fd6f85",
+              "on-secondary-container": "#a0a789",
+              "tertiary-container": "#dff684",
+              "on-error": "#490013",
+              "on-tertiary-fixed": "#404d00",
+              "inverse-primary": "#4954bc",
+              "on-primary-container": "#00055a",
+              "tertiary-fixed-dim": "#d6ed7d",
+              "outline": "#767293",
+              "surface-container-highest": "#26223f",
+              "on-primary": "#000b83",
+              "surface-bright": "#2c2848",
+              "primary-fixed-dim": "#a5adff",
+              "on-primary-fixed": "#041085",
+              "surface-variant": "#26223f",
+              "surface": "#0e0c1b",
+              "error-container": "#8a1632",
+              "on-secondary": "#3c432b",
+              "on-tertiary-container": "#4d5d00",
+              "on-surface-variant": "#aca7cb",
+              "on-primary-fixed-variant": "#2e38a1",
+              "on-tertiary-fixed-variant": "#5a6c02",
+              "primary-dim": "#8a95ff",
+              "on-secondary-fixed-variant": "#5e664b",
+              "surface-tint": "#919bff"
+            },
+            borderRadius: {
+              "DEFAULT": "0.5rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "2xl": "1.5rem",
+              "full": "9999px"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans", "sans-serif"],
+              "body": ["Plus Jakarta Sans", "sans-serif"],
+              "label": ["Plus Jakarta Sans", "sans-serif"],
+              "arabic": ["Amiri", "serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(38, 34, 63, 0.4);
+        backdrop-filter: blur(16px);
+        border-top: 1px solid rgba(72, 68, 99, 0.2);
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 4px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #484463;
+        border-radius: 10px;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Anchor (Shared Component Execution) -->
+<nav class="fixed top-0 w-full z-50 bg-[#0e0c1b]/60 backdrop-blur-xl border-b border-[#484463]/15 shadow-[0_40px_60px_-5px_rgba(0,0,0,0.12)] flex justify-between items-center px-6 h-16">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary text-[20px]">spa</span>
+</div>
+<span class="text-xl font-bold text-[#e8e2ff] tracking-tight">The Ethereal Sanctuary</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-lg hover:bg-[#26223f]/50 transition-colors duration-300 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[#aca7cb]">settings</span>
+</button>
+</div>
+</nav>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto">
+<!-- Progress Header -->
+<header class="mb-10 flex flex-col gap-6">
+<div class="flex justify-between items-end">
+<div>
+<span class="text-xs font-label uppercase tracking-[0.1em] text-primary mb-1 block">Morning Remembrances</span>
+<h1 class="text-4xl font-extrabold tracking-tight text-on-surface">Morning Azkar</h1>
+</div>
+<div class="text-right">
+<span class="text-3xl font-bold text-on-surface">24%</span>
+<span class="block text-[10px] uppercase tracking-widest text-on-surface-variant">Completed</span>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="h-2 w-full bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full w-[24%] bg-gradient-to-r from-primary to-primary-container shadow-[0_0_15px_rgba(145,155,255,0.4)]"></div>
+</div>
+</header>
+<!-- Recitation Cards List -->
+<div class="space-y-6">
+<!-- Card 1 (Active/To Do) -->
+<div class="glass-card p-6 rounded-2xl relative overflow-hidden group">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-label text-primary-fixed-dim bg-primary/10 px-2 py-0.5 rounded uppercase tracking-wider">Recite 1x</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-sm" data-icon="info">info</span>
+</div>
+<h3 class="text-lg font-bold mb-3 text-on-surface">Ayat al-Kursi</h3>
+<p class="text-2xl leading-relaxed text-right font-arabic mb-6 text-on-surface leading-[2.5rem]" dir="rtl">
+                    اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ...
+                </p>
+<div class="flex items-center justify-between gap-4">
+<div class="flex gap-1">
+<div class="w-1.5 h-1.5 rounded-full bg-primary shadow-[0_0_8px_rgba(145,155,255,0.6)]"></div>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary-container font-bold px-8 py-3 rounded-lg shadow-lg active:scale-95 transition-all">
+                        Tap to Complete
+                    </button>
+</div>
+</div>
+<!-- Card 2 (Completed) -->
+<div class="bg-surface-container-low/40 border border-outline-variant/10 p-6 rounded-2xl relative opacity-60">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-label text-on-surface-variant bg-surface-container-highest px-2 py-0.5 rounded uppercase tracking-wider">Recited 3x</span>
+</div>
+<span class="material-symbols-outlined text-primary-fixed" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h3 class="text-lg font-bold mb-3 text-on-surface-variant">Al-Ikhlas</h3>
+<p class="text-2xl leading-relaxed text-right font-arabic mb-6 text-on-surface-variant" dir="rtl">
+                    قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ
+                </p>
+<div class="flex items-center justify-between">
+<span class="text-xs uppercase tracking-widest text-on-surface-variant font-medium">Done</span>
+<div class="flex gap-1">
+<div class="w-2 h-2 rounded-full bg-primary-container/40"></div>
+<div class="w-2 h-2 rounded-full bg-primary-container/40"></div>
+<div class="w-2 h-2 rounded-full bg-primary-container/40"></div>
+</div>
+</div>
+</div>
+<!-- Card 3 (Upcoming) -->
+<div class="glass-card p-6 rounded-2xl group hover:bg-surface-container-high/50 transition-colors duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-label text-primary-fixed-dim bg-primary/10 px-2 py-0.5 rounded uppercase tracking-wider">Recite 1x</span>
+</div>
+</div>
+<h3 class="text-lg font-bold mb-3 text-on-surface">Asbahna wa Asbahal-Mulk</h3>
+<p class="text-2xl leading-relaxed text-right font-arabic mb-6 text-on-surface" dir="rtl">
+                    أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لاَ إِلَهَ إلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ...
+                </p>
+<div class="flex items-center justify-end">
+<button class="border border-outline-variant/30 text-primary font-bold px-8 py-3 rounded-lg hover:bg-primary/5 active:scale-95 transition-all">
+                        Tap
+                    </button>
+</div>
+</div>
+<!-- Bento Styled Extra Context -->
+<div class="grid grid-cols-2 gap-4 mt-12">
+<div class="bg-surface-container-low/60 p-5 rounded-2xl border border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary mb-2" data-icon="light_mode">light_mode</span>
+<h4 class="text-sm font-bold text-on-surface">Morning Merit</h4>
+<p class="text-xs text-on-surface-variant mt-1">Protection until the evening as promised by the Messenger ﷺ.</p>
+</div>
+<div class="bg-surface-container-low/60 p-5 rounded-2xl border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary-container mb-2" data-icon="history">history</span>
+<h4 class="text-sm font-bold text-on-surface">Streak</h4>
+<p class="text-xs text-on-surface-variant mt-1">You've completed your morning azkar 12 days in a row.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Shell (Shared Component Execution) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-[#131123]/80 backdrop-blur-2xl border-t border-[#484463]/15 shadow-2xl flex justify-around items-center px-4 pb-6 pt-3 rounded-t-[1.5rem]">
+<a class="flex flex-col items-center justify-center text-[#aca7cb] hover:text-indigo-200 transition-all ripple-effect duration-500" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="auto_awesome">auto_awesome</span>
+<span class="text-[10px] uppercase tracking-[0.05em] font-plus-jakarta mt-1">Sanctuary</span>
+</a>
+<!-- Active Tab: Azkar -->
+<a class="flex flex-col items-center justify-center bg-[#818cf8]/20 text-[#919bff] rounded-2xl px-3 py-1 ripple-effect duration-500" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="menu_book">menu_book</span>
+<span class="text-[10px] uppercase tracking-[0.05em] font-plus-jakarta mt-1">Azkar</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#aca7cb] hover:text-indigo-200 transition-all ripple-effect duration-500" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="brightness_low">brightness_low</span>
+<span class="text-[10px] uppercase tracking-[0.05em] font-plus-jakarta mt-1">Tasbeeh</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#aca7cb] hover:text-indigo-200 transition-all ripple-effect duration-500" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="auto_stories">auto_stories</span>
+<span class="text-[10px] uppercase tracking-[0.05em] font-plus-jakarta mt-1">Prayer</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#aca7cb] hover:text-indigo-200 transition-all ripple-effect duration-500" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="explore">explore</span>
+<span class="text-[10px] uppercase tracking-[0.05em] font-plus-jakarta mt-1">Qibla</span>
+</a>
+</nav>
+<!-- Floating Atmosphere Elements (Decorative) -->
+<div class="fixed top-1/4 -right-20 w-64 h-64 bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="fixed bottom-1/4 -left-20 w-80 h-80 bg-primary-container/5 rounded-full blur-[120px] pointer-events-none"></div>
+</body></html>
